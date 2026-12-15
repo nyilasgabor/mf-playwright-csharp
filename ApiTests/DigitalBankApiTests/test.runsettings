@@ -1,0 +1,11 @@
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="baseUrl" value="https://eng.digitalbank.masterfield.hu/bank/" />
+    <Parameter name="userName" value="jsmith" />
+    <Parameter name="userPassword" value="Demo123!" />
+    <Parameter name="user2Name" value="nsmith" />
+    <Parameter name="user2Password" value="Demo123!" />
+    <Parameter name="adminName" value="admin@demo.io" />
+    <Parameter name="adminPassword" value="Demo123!" />
+  </TestRunParameters>
+</RunSettings>
