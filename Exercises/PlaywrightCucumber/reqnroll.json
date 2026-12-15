@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.reqnroll.net/reqnroll-config-latest.json",
+  "language": {
+    "feature": "en-US"
+  },
+  "trace": {
+    "stepDefinitionSkeletonStyle": "CucumberExpressionAttribute"
+  },
+  "formatters": {
+    "html": {
+      "outputFilePath": "reports/cucumber-report.html"
+    },
+    "message": {
+      "outputFilePath": "reports/cucumber-report.ndjson"
+    }
+  }
+}

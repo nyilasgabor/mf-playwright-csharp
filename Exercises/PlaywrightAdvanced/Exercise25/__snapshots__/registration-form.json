@@ -1,0 +1,50 @@
+[
+  {
+    "Label": "Title",
+    "Id": "title",
+    "Required": true,
+    "HelperText": null
+  },
+  {
+    "Label": "First Name",
+    "Id": "firstName",
+    "Required": true,
+    "HelperText": "ex. James"
+  },
+  {
+    "Label": "Last Name",
+    "Id": "lastName",
+    "Required": true,
+    "HelperText": "ex. Smith"
+  },
+  {
+    "Label": "Date of Birth",
+    "Id": "dob",
+    "Required": true,
+    "HelperText": "ex. MM/DD/YYYY"
+  },
+  {
+    "Label": "Social Security Number",
+    "Id": "ssn",
+    "Required": true,
+    "HelperText": "ex. 123-45-6789"
+  },
+  {
+    "Label": "Username",
+    "Id": "emailAddress",
+    "Required": true,
+    "HelperText": "Allowed: 5-25 characters, lower case, upper case, numbers, \"@\" and \".\" characters."
+  },
+  {
+    "Label": "Password",
+    "Id": "password",
+    "Required": true,
+    "HelperText": null
+  },
+  {
+    "Label": "Confirm Password",
+    "Id": "confirmPassword",
+    "Required": true,
+    "HelperText": null
+  }
+]
